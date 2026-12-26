@@ -1,38 +1,38 @@
-BMW E60 M5: Android Auto и Apple CarPlay на одной флешке (CIC HIGH)
+# bmw-cic-connect
 
-Комплект собрал @nequarScript_bot (Telegram).
-Авторы программ: josemalm32 (Android Auto), wdijahah и участники (CarPlay, меню).
-Использованы CarPlay и меню 2026.12.16, Android Auto 1.1.3.
-Этот комплект в машине ещё не проверялся.
+Android Auto и Apple CarPlay на штатном экране BMW E60 с CIC HIGH: один комплект для флешки с меню на iDrive.
 
-ПЕРЕД УСТАНОВКОЙ
-- CIC HIGH (Navigation Professional, код опции 609). CCC не подходит.
-- Кодировка: REMOTE_HMI = aktiv, для CarPlay ещё SVS = aktiv.
-- Флешка FAT32. Зарядное устройство на аккумуляторе.
-- Заранее подготовьте флешку для удаления.
+Комплект собрал @nequarScript_bot (Telegram). Это сборка из чужих проектов, а не новая программа.
 
-УСТАНОВКА
-1. Распакуйте всё из архива в корень флешки.
-2. Заведите машину, дождитесь полной загрузки CIC.
-3. Вставьте флешку в USB в бардачке.
-4. В меню крутите шайбу iDrive. Начните с Install Android Auto и проверьте,
-   что всё работает. Потом вставьте флешку снова и выберите Install CarPlay.
-5. Не вынимайте флешку, пока CIC сам не перезагрузится.
+## Авторы
+| Часть | Автор | Версия |
+|---|---|---|
+| Android Auto | [josemalm32](https://github.com/josemalm32/bmw-cic-androidauto) | 1.1.3 |
+| CarPlay и меню | [wdijahah и участники](https://github.com/wdijahah/bmw-cic-mmi) | 2026.12.16 |
 
-CARPLAY
-Для подключения iPhone нужны файлы MFi (certificate.p7b и identity.pk8).
-Их в комплекте НЕТ, авторы проекта их не распространяют.
-Без них CarPlay установится, но не подключится. Android Auto они не нужны.
-Для беспроводного режима нужен адаптер на чипе RTL8821CU.
+## Внимание
+- В машине этот комплект не проверялся. Установка на свой риск: плагины пишутся во flash-память CIC.
+- Только CIC HIGH. CCC, CIC MID и NBT не поддерживаются.
+- Кодировка: `REMOTE_HMI = aktiv`, для CarPlay ещё `SVS = aktiv`.
+- Сертификата Android Auto (`AAHU.CRT`, `AAHU.KEY`) и файлов Apple MFi здесь нет.
 
-УДАЛЕНИЕ
-Та же установочная флешка: в меню пункты Uninstall.
-Если меню не открывается, используйте архив удаления.
+## Файлы
+- `release/bmw-cic-connect-install.zip`: установка
+- `release/bmw-cic-connect-uninstall.zip`: удаление
+- `source/`: исходный код программ и библиотек
+- `extras/russian.patch`: русское меню для AAPlugin 1.1.4-rc2; в комплект не входит, в машине не проверено
+- `licenses/`: лицензии
 
-ЕСЛИ ЧТО-ТО НЕ ТАК
-Посмотрите на флешке INSTALL.TXT, INSTMENU.TXT, AAINSTALL.TXT, CPLINSTALL.TXT.
+## Установка
+Инструкция лежит внутри архива (`ИНСТРУКЦИЯ.txt`).
 
-Исходный код:
-https://github.com/wdijahah/bmw-cic-mmi
-https://github.com/josemalm32/bmw-cic-androidauto
-Только некоммерческое использование.
+## Лицензии
+Части проекта имеют разные лицензии: GPL-3.0 (CarPlay и декодер), PolyForm Noncommercial 1.0.0
+(Android Auto, меню, часть файлов CarPlay), лицензия Realtek на прошивку Wi-Fi. Комплект целиком
+разрешается использовать и распространять только некоммерчески. Подробности в `licenses/NOTICE`.
+
+Проект не связан с BMW, Apple и Google.
+
+## English
+Unofficial bundle of the Android Auto and CarPlay plugins for BMW CIC HIGH by the authors above.
+Not tested in a car. Noncommercial use only. Sources are in `source/`, licences in `licenses/`.
