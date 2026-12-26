@@ -2,10 +2,6 @@
 
 Инструкция и ссылки на проекты авторов. Неофициально, не связано с BMW.
 
-## Скачать
-- CarPlay и меню: https://github.com/wdijahah/bmw-cic-mmi/releases
-- Android Auto: https://github.com/josemalm32/bmw-cic-androidauto/releases
-
 ## Требования
 - CIC HIGH (опция 609), CCC не подходит
 - Кодировка: REMOTE_HMI = aktiv, для CarPlay ещё SVS = aktiv
