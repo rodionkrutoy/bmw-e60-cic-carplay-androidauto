@@ -16,16 +16,6 @@ Android Auto и Apple CarPlay на штатном экране BMW E60 с CIC HI
 - Кодировка: `REMOTE_HMI = aktiv`, для CarPlay ещё `SVS = aktiv`.
 - Сертификата Android Auto (`AAHU.CRT`, `AAHU.KEY`) и файлов Apple MFi здесь нет.
 
-## Файлы
-- `release/bmw-cic-connect-install.zip`: установка
-- `release/bmw-cic-connect-uninstall.zip`: удаление
-- `source/`: исходный код программ и библиотек
-- `extras/russian.patch`: русское меню для AAPlugin 1.1.4-rc2; в комплект не входит, в машине не проверено
-- `licenses/`: лицензии
-
-## Установка
-Инструкция лежит внутри архива (`ИНСТРУКЦИЯ.txt`).
-
 ## Лицензии
 Части проекта имеют разные лицензии: GPL-3.0 (CarPlay и декодер), PolyForm Noncommercial 1.0.0
 (Android Auto, меню, часть файлов CarPlay), лицензия Realtek на прошивку Wi-Fi. Комплект целиком
